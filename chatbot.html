@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Study Assistant</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav>
+    <h1>StudySphere</h1>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="tasks.html">Tasks</a></li>
+        <li><a href="notes.html">Notes</a></li>
+        <li><a href="timer.html">Timer</a></li>
+        <li><a href="planner.html">Planner</a></li>
+        <li><a href="chatbot.html">Assistant</a></li>
+        <li><a href="game.html">Game</a></li>
+        
+    </ul>
+</nav>
+
+<div class="chat-container">
+
+    <h2>Study Assistant 🤖</h2>
+
+    <div id="chatBox"></div>
+
+    <input type="text"
+           id="userInput"
+           placeholder="Ask me anything...">
+
+    <button onclick="sendMessage()">Send</button>
+
+    <button onclick="startVoice()">🎤 Speak</button>
+
+</div>
+
+<script src="js/chatbot.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Knowledge Adventure</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav>
+    <h1>StudySphere</h1>
+</nav>
+
+<div class="game-container">
+
+    <h2>Knowledge Adventure</h2>
+
+    <p>Position: <span id="position">1</span></p>
+    <h3>🎲 </h3>
+
+    <div id="diceResult" class="dice">
+    -
+    </div>
+    <button onclick="rollDice()">
+        🎲 Roll 
+    </button>
+    <div class="question-box">
+
+    <h3 id="questionText">
+        Click Roll Dice to Start
+    </h3>
+
+    <input
+        type="text"
+        id="answerInput"
+        placeholder="Enter Answer">
+
+    <button onclick="checkAnswer()">
+        Submit
+    </button>
+
+    <p id="result"></p>
+
+</div>
+
+    <div id="board" class="board"></div>
+
+</div>
+
+<script src="js/game.js"></script>
+
+</body>
+</html>
